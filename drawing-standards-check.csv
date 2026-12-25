@@ -1,0 +1,16 @@
+check_id,rule,result,evidence
+S01,All sheets A3 landscape,PASS,5 pages measured
+S02,Sheet number on every sheet,PASS,"A-001, A-101, A-102, A-601, A-901"
+S03,"Revision, date and units on every sheet",PASS,Text extraction
+S04,Scale stated on every sheet,PASS,"1:125 on plans, NTS elsewhere"
+S05,Scale bar on plan sheets,PASS,"5 m bar label on A-101, A-102"
+S06,Overall dimensions on plans,PASS,32.8 and 27.6 m
+S07,Each room has dimension lines,FAIL,Sizes are text labels only
+S08,North arrow on plans,FAIL,Absent; orientation not supplied
+S09,"Drawn, checked and approved fields",FAIL,Absent from title block
+S10,Sheet count shown (n of N),FAIL,Absent
+S11,Text height at least 2.5 mm,FAIL,Smallest text 1.9 mm
+S12,Walls drawn with thickness,FAIL,Single lines; thickness not supplied
+S13,Labels clear of linework,FAIL,SPACE-0008 label meets door swing (seen in preview)
+S14,Legend for zone colours,PASS,A-102
+S15,Not-for-construction note,PASS,All sheets
